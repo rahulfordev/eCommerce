@@ -488,24 +488,24 @@ export default function Home() {
             <p className="text-slate-400 mb-6">
               &copy; Developed by{" "}
               <Link
-                href="https://nadim.vercel.app"
+                href="https://rahulfordev.vercel.app/"
                 className="hover:text-white transition-colors"
               >
-                Nadim Chodhury
+                Rahulfordev
               </Link>
             </p>
             <div className="flex justify-center space-x-6">
-              <Link href="https://github.com/nadim-chowdhury">
+              <Link href="https://github.com/Rahulfordev">
                 <button className="text-slate-400 hover:text-white transition-colors border rounded-full p-2 cursor-pointer">
                   <Github className="w-4 h-4" />
                 </button>
               </Link>
-              <Link href="https://www.linkedin.com/in/nadim-chowdhury">
+              <Link href="https://www.linkedin.com/in/rahulfordev">
                 <button className="text-slate-400 hover:text-white transition-colors border rounded-full p-2 cursor-pointer">
                   <Globe className="w-4 h-4" />
                 </button>
               </Link>
-              <Link href="https://nadim.vercel.app">
+              <Link href="https://rahulfordev.vercel.app/">
                 <button className="text-slate-400 hover:text-white transition-colors border rounded-full p-2 cursor-pointer">
                   <ExternalLink className="w-4 h-4" />
                 </button>

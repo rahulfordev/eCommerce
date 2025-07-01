@@ -87,11 +87,8 @@ export default function CustomerOverview() {
         {/* Header */}
         <div className="flex items-center justify-between mb-8">
           <div className="flex items-center gap-2">
-            <h1 className="text-3xl font-bold text-gray-900">Hi, Nadim</h1>
+            <h1 className="text-3xl font-bold text-gray-900">Hi, Md Rahul Ali</h1>
             <span className="text-3xl">👋</span>
-          </div>
-          <div className="text-sm text-gray-500">
-            Last updated: Today, 10:30 AM
           </div>
         </div>
 

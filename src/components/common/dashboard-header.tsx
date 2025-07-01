@@ -267,7 +267,7 @@ export default function DashboardHeader() {
               <div className="rounded-full bg-neutral-100 p-2">
                 <User className="w-4 h-4" />
               </div>
-              <span className="font-medium">Nadim Chowdhury</span>
+              <span className="font-medium">Rahul Ali</span>
               <ChevronDown className="w-4 h-4" />
             </Button>
           </PopoverTrigger>

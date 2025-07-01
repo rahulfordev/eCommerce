@@ -12,7 +12,7 @@ const inter = Inter({
 
 export const metadata: Metadata = {
   title: "eCommerce",
-  description: "Multi-vendor eCommerce platform developed by Nadim Chowdhury",
+  description: "Multi-vendor eCommerce platform developed by Rahulfordev",
 };
 
 export default function RootLayout({
